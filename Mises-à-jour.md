@@ -1,6 +1,7 @@
 ## Mise à jour applicative spécifiques
 
-* [[Vers 0.9.16|Mise-à-jour-0.9.16]]
+* [[Version 0.9.17|Mise-à-jour-0.9.17]]
+* [[Version 0.9.16|Mise-à-jour-0.9.16]]
 
 ***
 
