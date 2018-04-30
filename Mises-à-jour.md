@@ -29,3 +29,11 @@ ssh root@remocra.sdisxx.fr
 su postgres -c "/home/postgres/pdi_db/reset_pdi_db.sh"
 ```
 
+## Création des couches dans GeoServer
+
+Exécuter le script geoserver_data.sh (rejouable) :
+```
+ssh root@remocra.sdisxx.fr
+/home/postgres/geoserver_data.sh
+```
+
